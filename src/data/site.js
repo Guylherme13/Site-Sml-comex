@@ -1,16 +1,18 @@
 // ============ CONTEÚDO DO SITE ============
 // Textos, planos e preços ficam aqui, separados do código visual.
 // Para trocar um preço ou um texto, edite só este arquivo.
-import { Ship, CalendarCheck, RefreshCw, FolderOpen, BarChart3, Lightbulb,
-         MessageSquare, ClipboardList, Users, Search } from 'lucide-react';
+import {
+  Ship, CalendarCheck, RefreshCw, FolderOpen, BarChart3, Lightbulb,
+  MessageSquare, ClipboardList, Users, Search
+} from 'lucide-react';
 
 // >>> TROQUE PELOS DADOS REAIS DO DONO <<<
 export const contact = {
-  owner: 'Nome do dono',
-  whatsapp: '5585900000000', // só números: 55 + DDD + número
-  email: 'contato@exemplo.com.br',
+  owner: 'Samuel Vieira',
+  whatsapp: '5585991885658',
+  email: 'smlcomexsolutions@gmail.com',
   city: 'Fortaleza, CE',
-  instagram: '',
+  instagram: 'smlcomex',
   linkedin: '',
 };
 
@@ -19,8 +21,7 @@ export const whatsappLink = (msg = 'Olá! Gostaria de saber mais sobre a SmL Com
   `https://wa.me/${contact.whatsapp}?text=${encodeURIComponent(msg)}`;
 
 export const hero = {
-  title: 'Sua operação de Comércio Exterior organizada e sob controle.',
-  subtitle: 'Suporte administrativo especializado em Comércio Exterior',
+  title: 'SOLUÇÕES ESTRATÉGICAS PARA CONECTAR SUA EMPRESA AO MERCADO INTERNACIONAL',
 };
 
 export const problems = {
@@ -86,12 +87,18 @@ export const plans = {
   title: 'Encontre a solução ideal para sua operação',
   intro: 'Planos mensais de acompanhamento administrativo, dimensionados pela quantidade de embarques e pelo nível de suporte.',
   items: [
-    { tag: 'Entrada', name: 'SmL Essencial', price: 'R$ 690', limit: 'Até 5 embarques ativos simultâneos', highlight: false,
-      features: ['Controle centralizado dos embarques', 'Acompanhamento de ETD e ETA', 'Controle de prazos e pendências', 'Follow-up operacional', 'Histórico de atualizações', 'Relatório mensal', 'Reunião mensal de alinhamento'] },
-    { tag: 'Intermediário', name: 'SmL Gestão', price: 'R$ 990', limit: 'Até 10 embarques ativos simultâneos', highlight: true, extra: 'Tudo do Essencial, mais:',
-      features: ['Relatório semanal', 'Checklist administrativo de documentos', 'Free time e devolução de contêineres', 'Indicadores de atrasos e pendências'] },
-    { tag: 'Completo', name: 'SmL Consultoria', price: 'R$ 1.790', limit: 'Até 20 embarques ativos simultâneos', highlight: false, extra: 'Tudo do Gestão, mais:',
-      features: ['Relatório semanal executivo', 'Cotação comparativa de fretes', 'Pesquisa de mercado e destinos', 'Indicadores e análise mensal', 'Reunião semanal de acompanhamento'] },
+    {
+      tag: 'Entrada', name: 'SmL Essencial', price: 'R$ 690', limit: 'Até 5 embarques ativos simultâneos', highlight: false,
+      features: ['Controle centralizado dos embarques', 'Acompanhamento de ETD e ETA', 'Controle de prazos e pendências', 'Follow-up operacional', 'Histórico de atualizações', 'Relatório mensal', 'Reunião mensal de alinhamento']
+    },
+    {
+      tag: 'Intermediário', name: 'SmL Gestão', price: 'R$ 990', limit: 'Até 10 embarques ativos simultâneos', highlight: true, extra: 'Tudo do Essencial, mais:',
+      features: ['Relatório semanal', 'Checklist administrativo de documentos', 'Free time e devolução de contêineres', 'Indicadores de atrasos e pendências']
+    },
+    {
+      tag: 'Completo', name: 'SmL Consultoria', price: 'R$ 1.790', limit: 'Até 20 embarques ativos simultâneos', highlight: false, extra: 'Tudo do Gestão, mais:',
+      features: ['Relatório semanal executivo', 'Cotação comparativa de fretes', 'Pesquisa de mercado e destinos', 'Indicadores e análise mensal', 'Reunião semanal de acompanhamento']
+    },
   ],
   extras: [
     { name: 'Embarque excedente (avulso)', price: 'R$ 390' },

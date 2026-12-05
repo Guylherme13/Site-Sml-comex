@@ -2,6 +2,31 @@
 @tailwind components;
 @tailwind utilities;
 
-html { scroll-behavior: smooth; }
-body { @apply bg-cream text-navy font-sans antialiased; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply bg-cream text-navy font-sans antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Herói com parallax */
+.heroi-parallax {
+    will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .heroi-parallax {
+        transform: none !important;
+    }
+}
+
+.heroi-imagem {
+    filter: saturate(1.3) contrast(1.16);
+}

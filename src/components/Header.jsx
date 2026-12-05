@@ -1,30 +1,45 @@
 import Image from 'next/image';
-import { whatsappLink } from '@/data/site';
+
+// Mesma logo e mesma correção de cor do Hero.
+// Se mudar aqui, mude também no Hero.jsx para as duas continuarem iguais.
+const LOGO = '/logo-transparente.png';
+const COR_LOGO = 'hue-rotate(-12deg) saturate(0.75) brightness(0.94) contrast(1.06)';
 
 // Menu do topo. Para adicionar um item, inclua uma linha em "links".
 const links = [
-  { href: '#servicos', label: 'Serviços' },
-  { href: '#sobre', label: 'Sobre' },
-  { href: '#planos', label: 'Planos' },
+  { href: '#servicos', label: 'O que fazemos' },
+  { href: '#como-funciona', label: 'Como funciona' },
+  { href: '#sobre', label: 'Quem somos' },
   { href: '#contato', label: 'Contato' },
 ];
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-40 bg-navy/95 backdrop-blur border-b border-gold/20">
-      <div className="mx-auto max-w-6xl px-6 py-3 flex items-center justify-between">
-        <a href="#topo" aria-label="SmL Comex, início">
-          <Image src="/logo.png" alt="SmL Comex" width={96} height={59} />
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-gold/20 bg-navy/40 backdrop-blur-md">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+        <a href="#topo" aria-label="SmL Comex, início" className="shrink-0">
+          <Image
+            src={LOGO}
+            alt="SmL Comex"
+            width={1600}
+            height={900}
+            priority
+            className="h-11 w-auto sm:h-12"
+            style={{ filter: COR_LOGO }}
+          />
         </a>
-        <nav className="hidden md:flex gap-8 text-sm text-cream/90">
+
+        <nav className="hidden gap-6 whitespace-nowrap text-sm text-cream/90 md:flex lg:gap-8">
           {links.map((l) => (
-            <a key={l.href} href={l.href} className="hover:text-gold focus-visible:outline outline-gold">{l.label}</a>
+            <a
+              key={l.href}
+              href={l.href}
+              className="transition-colors hover:text-gold focus-visible:outline outline-gold"
+            >
+              {l.label}
+            </a>
           ))}
         </nav>
-        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer"
-           className="rounded bg-gold px-4 py-2 text-sm font-semibold text-navy hover:bg-cream">
-          Falar no WhatsApp
-        </a>
       </div>
     </header>
   );

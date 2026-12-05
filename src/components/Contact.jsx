@@ -1,18 +1,47 @@
-import Section from './Section';
-import { contact, whatsappLink } from '@/data/site';
+import { whatsappLink } from '@/data/site';
+import SectionHeading from './SectionHeading';
+import QualificadorWhatsApp from './QualificadorWhatsApp';
 
-// ETAPA 1: contato por links diretos (WhatsApp e e-mail).
-// ETAPA 3 (próxima): aqui entra o formulário que grava no banco de dados.
+// ---- CONTATO: edite o e-mail aqui ----
+const EMAIL = 'smlcomexsolutions@gmail.com';
+
 export default function Contact() {
   return (
-    <Section id="contato" dark title="Vamos organizar seus embarques?" intro="Conte rapidamente como é a sua operação. Respondemos direto, sem burocracia.">
-      <div className="flex flex-wrap gap-4">
-        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer"
-           className="rounded bg-gold px-6 py-3 font-semibold text-navy hover:bg-cream">Chamar no WhatsApp</a>
-        <a href={`mailto:${contact.email}`} className="rounded border border-gold px-6 py-3 text-gold hover:bg-gold hover:text-navy">
-          {contact.email}
-        </a>
+    <section
+      id="contato"
+      className="scroll-mt-20 border-t border-gold/25 bg-navy py-24 text-cream"
+    >
+      <div className="mx-auto max-w-4xl px-6">
+        <SectionHeading
+          tone="light"
+          kicker="Contato"
+          title="Qual é o próximo passo da sua empresa no comércio exterior?"
+          lead="Responda três perguntas rápidas e a conversa já começa pelo ponto certo. Ou chame direto, se preferir."
+        />
+
+        <QualificadorWhatsApp />
+
+        {/* saída rápida para quem não quer responder nada */}
+        <p className="mt-6 text-sm text-cream/50">
+          Prefere conversar sem responder?{' '}
+          <a
+            href={whatsappLink()}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold text-gold underline-offset-4 hover:underline"
+          >
+            Chame no WhatsApp
+          </a>{' '}
+          ou escreva para{' '}
+          <a
+            href={`mailto:${EMAIL}`}
+            className="font-semibold text-cream/80 underline-offset-4 hover:underline"
+          >
+            {EMAIL}
+          </a>
+          .
+        </p>
       </div>
-    </Section>
+    </section>
   );
 }
