@@ -39,9 +39,7 @@ const ETAPAS = [
 ];
 
 function linkWhatsApp(texto) {
-    const base = whatsappLink();
-    const separador = base.includes('?') ? '&' : '?';
-    return `${base}${separador}text=${encodeURIComponent(texto)}`;
+    return whatsappLink(texto);
 }
 
 function montarResumo(respostas) {
@@ -118,8 +116,8 @@ export default function QualificadorWhatsApp() {
                                     onClick={() => responder(opcao)}
                                     aria-pressed={ativa}
                                     className={`rounded-full border px-4 py-2 text-sm transition-colors ${ativa
-                                            ? 'border-gold bg-gold text-navy'
-                                            : 'border-cream/25 text-cream/80 hover:border-gold hover:text-gold'
+                                        ? 'border-gold bg-gold text-navy'
+                                        : 'border-cream/25 text-cream/80 hover:border-gold hover:text-gold'
                                         }`}
                                 >
                                     {opcao}

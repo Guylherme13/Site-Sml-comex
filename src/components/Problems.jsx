@@ -32,6 +32,9 @@ const abertura =
 
 const contraponto = 'Ou já atua, mas precisa de mais controle e organização?';
 
+// etiqueta dourada que aparece em cima da lista de dificuldades
+const chamada = 'Sua empresa sofre com:';
+
 export default function Problems() {
   return (
     <section id="dores" className="scroll-mt-20 border-b border-navy/10 py-24">
@@ -47,33 +50,39 @@ export default function Problems() {
               {abertura}
             </h2>
 
-            <p className="mt-4 border-l-2 border-gold pl-4 font-display text-lg font-bold leading-snug text-navy/80 md:text-xl">
+            <p className="mt-4 border-l-2 border-gold pl-4 font-display text-lg font-bold leading-snug text-navy md:text-xl">
               {contraponto}
             </p>
           </div>
 
-          {/* coluna direita: as cinco dores */}
-          <ol className="divide-y divide-navy/10 border-t border-navy/10">
-            {dores.map((d, i) => (
-              <li key={d.titulo} className="group flex gap-6 py-7 first:pt-6">
-                <span
-                  className="mt-0.5 font-display text-sm font-bold tabular-nums text-navy/25 transition-colors group-hover:text-gold"
-                  aria-hidden="true"
-                >
-                  {String(i + 1).padStart(2, '0')}
-                </span>
+          {/* coluna direita: etiqueta + as cinco dores */}
+          <div>
+            <p className="pb-4 text-[10px] uppercase tracking-[0.3em] text-gold">
+              {chamada}
+            </p>
 
-                <div>
-                  <h3 className="font-display text-base font-bold leading-snug text-navy md:text-lg">
-                    {d.titulo}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-navy/65">
-                    {d.texto}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ol>
+            <ol className="divide-y divide-navy/10 border-t border-navy/10">
+              {dores.map((d, i) => (
+                <li key={d.titulo} className="flex gap-6 py-7 first:pt-6">
+                  <span
+                    className="mt-0.5 font-display text-sm font-bold tabular-nums text-gold"
+                    aria-hidden="true"
+                  >
+                    {String(i + 1).padStart(2, '0')}
+                  </span>
+
+                  <div>
+                    <h3 className="font-display text-base font-bold leading-snug text-navy md:text-lg">
+                      {d.titulo}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-navy/65">
+                      {d.texto}
+                    </p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
       </div>
     </section>

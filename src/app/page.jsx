@@ -5,7 +5,6 @@ import Servicos from '@/components/Servicos';
 import FaixaFoto from '@/components/FaixaFoto';
 import HowItWorks from '@/components/HowItWorks';
 import About from '@/components/About';
-import BeforeAfter from '@/components/BeforeAfter';
 import TiraImagens from '@/components/TiraImagens';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
@@ -21,7 +20,6 @@ export default function Home() {
         <FaixaFoto />
         <HowItWorks />
         <About />
-        <BeforeAfter />
         <TiraImagens />
         <Contact />
       </main>

@@ -79,7 +79,7 @@ export default function Servicos() {
                 <div className="mx-auto mt-12 max-w-2xl border-t border-cream/15 pt-8">
                     <p className="text-sm leading-relaxed text-cream/60">
                         <span className="font-semibold text-cream">
-                            Por onde começar.
+                            Por onde começar?
                         </span>{' '}
                         Quem já exporta sente mais falta do acompanhamento operacional:
                         prazo, documento e pendência no mesmo lugar. Quem ainda vai começar

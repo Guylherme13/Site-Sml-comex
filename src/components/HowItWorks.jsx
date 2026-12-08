@@ -60,7 +60,7 @@ export default function HowItWorks() {
                 />
 
                 <span
-                  className="font-display text-4xl font-bold leading-none text-navy/20"
+                  className="font-display text-4xl font-bold leading-none text-gold"
                   aria-hidden="true"
                 >
                   {p.numero}

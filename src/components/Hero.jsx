@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { whatsappLink } from '@/data/site';
 
 // ---- TEXTO DO HERÓI (edite aqui) ----
-const TITULO = 'Operação organizada e espaço para crescer no mercado internacional';
+const TITULO = 'Operação organizada, sob controle e pronta para crescer no mercado internacional';
 
 const LOGO = '/logo-transparente.png';
 const FILTRO_LOGO =
@@ -60,7 +60,7 @@ export default function Hero() {
 
       <div className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-gradient-to-t from-navy via-navy/75 to-transparent" />
 
-      <div className="relative mx-auto flex w-full max-w-3xl flex-1 flex-col items-center justify-center px-6 pb-12 pt-16 text-center">
+      <div className="relative mx-auto flex w-full max-w-5xl flex-1 flex-col items-center justify-center px-6 pb-12 pt-16 text-center">
         <Image
           src={LOGO}
           alt="SmL Comex"
