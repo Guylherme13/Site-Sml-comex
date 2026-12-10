@@ -5,9 +5,9 @@ const cinzel = Cinzel({ subsets: ['latin'], variable: '--font-cinzel' });
 const montserrat = Montserrat({ subsets: ['latin'], variable: '--font-montserrat' });
 
 export const metadata = {
-  title: 'SmL Comex | Suporte administrativo em Comércio Exterior',
+  title: 'SmL Comex | Seu departamento de Comércio Exterior',
   description:
-    'Acompanhamento de embarques, controle de prazos e relatórios para empresas que exportam e importam.',
+    'Operação organizada, sob controle e pronta para crescer no mercado internacional. Acompanhamento de embarques, prazos e documentos para empresas que exportam ou querem começar.',
 };
 
 export default function RootLayout({ children }) {
